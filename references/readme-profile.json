@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 394｜Lazy Reclining Doodle: keeps the photograph in the upper half and turns its subject and a few characteristic small objects into a small, relaxed hand-drawn cluster below. The subject becomes a rounded, comically reclining form set on a diagonal; small objects become scattered symbols on the opposing diagonal. Wobbly soft grey brush lines, pale flat colour, dry-brush hatching and dabbed blush leave large areas white inside the forms, while photo-derived hues stay high-key, soft and low-contrast with tiny pastel accents. One short handwritten line sits at upper left and a few smaller lines at lower right, following the outline and voicing a concrete thought about an object or action. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-394 or asks for a lazy hand-journal doodle from a photo.",
+  "short_description": "斜躺软线涂鸦：把照片主体画成松弛斜躺的手绘小像，配上贴着轮廓的心声",
+  "zh-CN": {
+    "name": "斜躺软线涂鸦",
+    "tagline": "把照片主体画成松弛斜躺的小像，配上贴着轮廓的心声。",
+    "look": "上半保留原照片的真实摄影风貌。下半在洁白底上，用灰色软笔颤线、淡色平涂、干擦短排线和腮红点染画出圆润斜躺的主体；内部留出大块白色，颜色随照片变化，整体柔淡低对比，点缀少量粉彩色。主体沿对角线倾斜，小物散落在另一条对角线上，图文收在下半中央的一小簇，周围留白明显更多。左上一行短句、右下几行小字用同一支笔手写，沿轮廓弧形倾斜，写主体与照片中具体物件或动作有关的心声。",
+    "traits": [
+      "灰色软笔颤线",
+      "斜躺圆润主体",
+      "淡色平涂与干擦排线",
+      "大块内部留白",
+      "手写物件心声"
+    ],
+    "good": [
+      "轮廓清楚的单个主体：一只猫、一个人、一只鸟",
+      "带有少量典型小物的静物：一杯饮料、一碗水果",
+      "简洁的自然或建筑场景：一座山、一张椅子"
+    ],
+    "poor": [
+      "主体很多或彼此重叠的拥挤照片",
+      "需要保留繁复细节、写实质感或鲜明强对比的照片",
+      "需要装饰边框、铺满画面的文字或额外图案的需求"
+    ]
+  },
+  "en": {
+    "name": "Lazy Reclining Doodles",
+    "tagline": "Turns the photo’s subject into a relaxed reclining doodle with a small handwritten thought.",
+    "look": "The upper half keeps the photo’s true photographic look. Below, soft wobbly grey brush lines, pale flat colour, dry-brush hatching and dabbed blush shape a rounded subject in a reclining pose on a clean white ground; large areas inside the form stay uncoloured, and photo-derived hues remain soft and low-contrast with tiny pastel accents. The subject lies along one diagonal, with small objects scattered along the other, and the drawing and lettering gather into a small central cluster surrounded by ample white. One short handwritten line at upper left and a few smaller lines at lower right follow the outline’s curve and voice a concrete thought about an object or action in the photo.",
+    "traits": [
+      "Soft wobbly grey brush lines",
+      "Rounded reclining subject",
+      "Pale colour and dry-brush hatching",
+      "Large reserved white areas",
+      "Handwritten object thoughts"
+    ],
+    "good": [
+      "A single subject with a clear outline: a cat, a person or a bird",
+      "Still lifes with a few characteristic objects: a drink, a bowl of fruit",
+      "Simple nature or building scenes: a mountain, a chair"
+    ],
+    "poor": [
+      "Crowded photos with many overlapping subjects",
+      "Photos that need intricate detail, photorealism or strong contrast",
+      "Requests for borders, page-filling text or added decoration"
+    ]
+  },
+  "ja": {
+    "name": "寝そべり手描きドゥードゥル",
+    "tagline": "写真の主体を、くつろいで寝そべる落書きにし、小さな手書きのひと言を添えます。",
+    "look": "上半分には写真本来の写真的な見え方が残ります。下半分は白地に、やわらかく揺れる灰色の筆線、淡いベタ塗り、乾いた短いハッチング、頬の点描を使い、丸みのある主体を斜めに寝そべらせて描きます。形の内側には大きな白い部分を残し、色は写真から取りながら淡く低コントラストに整え、小さなパステル色を添えます。主体を一方の対角線に置き、小物を反対側に散らし、絵と言葉を下半分の中央に小さくまとめて余白を広く取ります。左上の短い一行と右下の数行は同じペンで手書きし、輪郭に沿って傾け、写真にある物や動作について主体の心の声を記します。",
+    "traits": [
+      "揺れる灰色の筆線",
+      "丸く寝そべる主体",
+      "淡い色と乾いたハッチング",
+      "形の内側に残る白",
+      "物についての手書きの声"
+    ],
+    "good": [
+      "輪郭のわかりやすい単体：猫、人、鳥",
+      "少数の小物を伴う静物：飲み物、果物の器",
+      "簡潔な自然や建物の風景：山、椅子"
+    ],
+    "poor": [
+      "主体が多く、互いに重なり合う写真",
+      "細部や写実感、強いコントラストを保つ必要がある写真",
+      "枠飾り、画面いっぱいの文字、追加の装飾を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "비스듬히 누운 손그림 낙서",
+    "tagline": "사진 속 주체를 편안하게 비스듬히 누운 낙서로 그리고 짧은 손글씨 속말을 더합니다.",
+    "look": "위쪽 절반은 사진의 실제 사진 느낌을 유지합니다. 아래쪽은 깨끗한 흰 바탕에 부드럽게 흔들리는 회색 붓선, 옅은 단색 채색, 마른 붓의 짧은 빗금, 볼에 찍은 홍조로 둥글고 느긋하게 비스듬히 누운 주체를 그립니다. 형태 안쪽은 넓게 흰 채로 남기고, 사진에서 가져온 색은 부드럽고 대비를 낮춰 작은 파스텔 색으로 강조합니다. 주체는 한 대각선에 놓고 작은 물건은 반대 대각선에 흩어 배치하며, 그림과 글은 아래쪽 중앙의 작은 덩어리로 모아 넉넉한 여백을 둡니다. 왼쪽 위의 짧은 한 줄과 오른쪽 아래의 몇 줄은 같은 펜으로 손글씨를 쓰고 윤곽을 따라 기울여, 사진 속 구체적인 물건이나 동작에 관한 주체의 속말을 담습니다.",
+    "traits": [
+      "부드럽게 흔들리는 회색 붓선",
+      "둥글고 비스듬히 누운 주체",
+      "옅은 색과 마른 붓 빗금",
+      "형태 안쪽의 넓은 여백",
+      "물건에 관한 손글씨 속말"
+    ],
+    "good": [
+      "윤곽이 분명한 단일 주체: 고양이, 사람, 새",
+      "몇 가지 특징적인 소품이 있는 정물: 음료, 과일 그릇",
+      "간결한 자연이나 건물 장면: 산, 의자"
+    ],
+    "poor": [
+      "주체가 많고 서로 겹치는 복잡한 사진",
+      "세밀한 묘사나 사실감, 강한 대비를 유지해야 하는 사진",
+      "테두리 장식, 화면을 채우는 글자, 추가 장식을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "خربشات مسترخية متكئة",
+    "tagline": "يحوّل العنصر في الصورة إلى رسمة مسترخية متكئة، مع خاطر قصير بخط اليد.",
+    "look": "يحافظ النصف العلوي على المظهر الفوتوغرافي الحقيقي للصورة. وفي الأسفل، ترسم خطوط رمادية لينة ومتعرجة، وألوان مسطحة باهتة، وتهشيرات قصيرة بفرشاة جافة، ولمسات وردية على الخدين عنصراً مستديراً مسترخياً ومائلاً على أرضية بيضاء نظيفة. تُترك مساحات بيضاء واسعة داخل الشكل، وتبقى الألوان مأخوذة من الصورة وناعمة منخفضة التباين، مع لمسات باستيل صغيرة. يمتد العنصر على قطر، وتتوزع الأشياء الصغيرة على القطر المقابل؛ وتُجمع الرسمة والكلمات في بقعة صغيرة بوسط الجزء السفلي تحيط بها مساحة فارغة أوسع. يظهر سطر قصير مكتوب باليد أعلى اليسار، وتتبعه أسطر صغيرة أسفل اليمين، بالقلم نفسه ومائلة مع انحناء المحيط، لتنقل خاطراً عن شيء أو فعل محدد في الصورة.",
+    "traits": [
+      "خطوط رمادية لينة ومتعرجة",
+      "عنصر مستدير مائل للاسترخاء",
+      "ألوان باهتة وتهشير جاف",
+      "مساحات بيضاء داخل الشكل",
+      "خواطر مكتوبة عن الأشياء"
+    ],
+    "good": [
+      "عنصر منفرد واضح المحيط: قطة أو شخص أو طائر",
+      "لقطات لأشياء مع بضعة عناصر مميزة: مشروب أو وعاء فاكهة",
+      "مشاهد طبيعية أو مبانٍ بسيطة: جبل أو كرسي"
+    ],
+    "poor": [
+      "صور مزدحمة بعناصر كثيرة متداخلة",
+      "صور تتطلب تفاصيل دقيقة أو مظهراً واقعياً أو تبايناً قوياً",
+      "طلبات لإطار زخرفي أو نص يملأ الصفحة أو زخارف إضافية"
+    ]
+  }
+}
