@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 394｜Lazy Reclining Doodle: keeps the photograph in the upper half and turns its subject and a few characteristic small objects into a small, relaxed hand-drawn cluster below. The subject becomes a rounded, comically reclining form set on a diagonal; small objects become scattered symbols on the opposing diagonal. Wobbly soft grey brush lines, pale flat colour, dry-brush hatching and dabbed blush leave large areas white inside the forms, while photo-derived hues stay high-key, soft and low-contrast with tiny pastel accents. One short handwritten line sits at upper left and a few smaller lines at lower right, following the outline and voicing a concrete thought about an object or action. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-394 or asks for a lazy hand-journal doodle from a photo.",
-  "short_description": "斜躺软线涂鸦：把照片主体画成松弛斜躺的手绘小像，配上贴着轮廓的心声",
+  "short_description": "眯眼粉腮脸·干擦短排线·午睡眼罩：把照片主体画成松弛斜躺的手绘小像，配上贴着轮廓的心声",
   "zh-CN": {
-    "name": "斜躺软线涂鸦",
+    "name": "眯眼粉腮脸·干擦短排线·午睡眼罩",
+    "old_name": "斜躺软线涂鸦",
+    "open": "冷硬的雪山和笔直的松树，到了下半截全躺平了。它们闭着眼、抹着腮红，还在纸上写了心声。",
+    "points": [
+      {
+        "title": "山脸空着不涂色",
+        "text": "雪山湖泊那张，原照里蓝天和山林很满。下半截没涂蓝天，山脸正中留白，山顶和山坡擦了淡黄和蓝灰。省掉填色，白纸自己鼓出圆胖体积，粉腮红也清清楚楚。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "松树干改行当腿脚",
+        "text": "雾中双松树那张，直树干歪了过来，底下伸出细腿，还翘着小脚丫，树冠边上弯出细胳膊。树干不再扎土，重心整个往后一仰。站直的松树换成了翘脚斜靠的身子，松垮又滑稽。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "想把东西画圆胖，主体正中留白别涂。用灰色软笔颤线勾边，沿轮廓轻擦短排线，白纸自己就撑出鼓胀感。换成画茶壶或面包，也一样软胖。",
+    "trick_prompt": "洁白底手绘涂鸦，主体圆润斜躺，灰色软笔颤线勾边，内部大块留白，沿轮廓干擦淡彩短排线并点粉腮红。",
+    "when": "原本硬挺或者静止的风景照、静物照：雪山、松树、海边灯塔，或者草地上的马。",
     "tagline": "把照片主体画成松弛斜躺的小像，配上贴着轮廓的心声。",
     "look": "上半保留原照片的真实摄影风貌。下半在洁白底上，用灰色软笔颤线、淡色平涂、干擦短排线和腮红点染画出圆润斜躺的主体；内部留出大块白色，颜色随照片变化，整体柔淡低对比，点缀少量粉彩色。主体沿对角线倾斜，小物散落在另一条对角线上，图文收在下半中央的一小簇，周围留白明显更多。左上一行短句、右下几行小字用同一支笔手写，沿轮廓弧形倾斜，写主体与照片中具体物件或动作有关的心声。",
     "traits": [

@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 394"
-  short_description: "斜躺软线涂鸦：把照片主体画成松弛斜躺的手绘小像，配上贴着轮廓的心声"
+  short_description: "眯眼粉腮脸·干擦短排线·午睡眼罩：把照片主体画成松弛斜躺的手绘小像，配上贴着轮廓的心声"
   default_prompt: "Use $xxd-panel-394 to turn my photo into Lazy Reclining Doodles artwork."
